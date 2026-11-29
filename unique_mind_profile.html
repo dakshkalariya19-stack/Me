@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>What Makes Your Mind Different?</title>
+<style>
+:root{
+  --bg:#0a0d14; --card:#111722; --card2:#151c29; --text:#f4f7fb;
+  --muted:#9da8ba; --line:#273143; --accent:#7dd3fc; --accent2:#a78bfa;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;background:radial-gradient(circle at 15% 0%,#18233a 0,transparent 35%),var(--bg);
+  color:var(--text);font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  line-height:1.6;
+}
+main{max-width:980px;margin:auto;padding:28px 18px 60px}
+.hero{padding:50px 0 30px}
+.kicker{color:var(--accent);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.78rem}
+h1{font-size:clamp(2.4rem,7vw,5rem);line-height:1.02;margin:12px 0 18px;max-width:850px}
+.hero p{font-size:1.08rem;color:var(--muted);max-width:720px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:20px}
+.card{
+  background:linear-gradient(145deg,var(--card),var(--card2));
+  border:1px solid var(--line);border-radius:20px;padding:24px;
+}
+.card h2{margin-top:0;font-size:1.25rem}
+.big{font-size:2rem;font-weight:800}
+.muted{color:var(--muted)}
+.tag{display:inline-block;border:1px solid #344057;border-radius:999px;padding:5px 10px;margin:4px 4px 0 0;color:#dbe5f5;font-size:.82rem}
+section{margin-top:34px}
+.insight{
+  border-left:3px solid var(--accent);padding:16px 20px;background:#0f1520;border-radius:0 14px 14px 0;
+}
+.bar{height:10px;background:#202a3b;border-radius:99px;overflow:hidden;margin:8px 0 16px}
+.fill{height:100%;background:linear-gradient(90deg,var(--accent),var(--accent2));border-radius:99px}
+footer{margin-top:45px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+@media(max-width:700px){.grid{grid-template-columns:1fr}main{padding:20px 14px 45px}.hero{padding-top:30px}}
+</style>
+</head>
+<body>
+<main>
+  <header class="hero">
+    <div class="kicker">Personal strengths profile</div>
+    <h1>You think in opportunities, not just ideas.</h1>
+    <p>
+      This profile is based on your answers to a 15-question exploratory quiz.
+      It is not a psychological diagnosis or a scientific personality test.
+      Instead, it highlights the patterns visible in the choices you made.
+    </p>
+  </header>
+
+  <section class="grid">
+    <article class="card">
+      <h2>Your strongest pattern</h2>
+      <div class="big">Opportunity + originality</div>
+      <p class="muted">
+        You repeatedly chose answers involving unusual approaches, practical
+        opportunities, scalability, and turning ideas into something bigger.
+      </p>
+    </article>
+    <article class="card">
+      <h2>Your unusual combination</h2>
+      <div class="big">Creative + commercial</div>
+      <p class="muted">
+        You don't appear interested in creativity only for creativity's sake.
+        You naturally connect new ideas with usefulness, money, growth, or a
+        larger opportunity.
+      </p>
+    </article>
+  </section>
+
+  <section>
+    <h2>What stood out in your answers</h2>
+    <div class="grid">
+      <article class="card">
+        <h2>1. You look for the bigger possibility</h2>
+        <p>
+          In Q1 you chose to imagine how an idea could go further. Later,
+          you favored ideas that could grow into larger businesses. This
+          suggests you naturally think beyond the first version of an idea.
+        </p>
+        <span class="tag">Vision</span><span class="tag">Scale</span>
+      </article>
+      <article class="card">
+        <h2>2. You prefer unconventional routes</h2>
+        <p>
+          In Q3 you chose a completely unconventional approach to a difficult
+          problem. You also repeatedly favored finding overlooked opportunities
+          rather than simply copying an existing path.
+        </p>
+        <span class="tag">Original thinking</span><span class="tag">Experimentation</span>
+      </article>
+      <article class="card">
+        <h2>3. You think about use, not just technology</h2>
+        <p>
+          When asked about new technology, you chose using it to build something
+          people could pay for. That points toward a product-oriented way of
+          thinking: technology is a means, not necessarily the final goal.
+        </p>
+        <span class="tag">Product thinking</span><span class="tag">Practicality</span>
+      </article>
+      <article class="card">
+        <h2>4. You are interested in changing the market around an idea</h2>
+        <p>
+          When an idea already existed, you chose finding a different market or
+          use for it. That's different from simply asking, “How do I copy this?”
+          You tend to ask, “Where else could this work?”
+        </p>
+        <span class="tag">Adaptability</span><span class="tag">Market thinking</span>
+      </article>
+    </div>
+  </section>
+
+  <section>
+    <h2>Your likely strengths</h2>
+    <div class="card">
+      <p><strong>Big-picture thinking</strong></p>
+      <div class="bar"><div class="fill" style="width:92%"></div></div>
+      <p><strong>Opportunity spotting</strong></p>
+      <div class="bar"><div class="fill" style="width:90%"></div></div>
+      <p><strong>Original problem solving</strong></p>
+      <div class="bar"><div class="fill" style="width:88%"></div></div>
+      <p><strong>Product/business orientation</strong></p>
+      <div class="bar"><div class="fill" style="width:86%"></div></div>
+      <p><strong>Interest in building</strong></p>
+      <div class="bar"><div class="fill" style="width:82%"></div></div>
+      <p class="muted">
+        These are illustrative profile scores derived from your quiz choices,
+        not measured psychological scores.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <h2>The most distinctive part</h2>
+    <div class="insight">
+      <strong>You seem to combine “What if?” with “Could this become something?”</strong>
+      <p>
+        Many people can enjoy unusual ideas. Your answers repeatedly added a
+        second layer: usefulness, earning potential, scale, or a new market.
+        That combination is the clearest distinctive pattern in this quiz.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Potential blind spots to watch</h2>
+    <div class="grid">
+      <article class="card">
+        <h2>Too many possibilities</h2>
+        <p class="muted">
+          Strong idea generation can make it tempting to keep searching for a
+          better opportunity instead of finishing the current one.
+        </p>
+      </article>
+      <article class="card">
+        <h2>Big vision needs small tests</h2>
+        <p class="muted">
+          Your preference for scale can be powerful, but the fastest way to
+          discover whether a big idea works is often a tiny real-world test.
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <section>
+    <h2>A useful project formula for you</h2>
+    <div class="card">
+      <p class="big">Unusual idea → real problem → tiny prototype → real users → scale</p>
+      <p class="muted">
+        This fits the strongest pattern in your answers: don't kill the unusual
+        idea, but don't build the giant version immediately either. Test the
+        smallest version that can prove whether the opportunity is real.
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    Created from your 15 quiz responses. No face, photographs, or modeling
+    information is used on this page.
+  </footer>
+</main>
+</body>
+</html>
